@@ -6,7 +6,7 @@ var reels = [
     isLiked: false,
     commentCount: 342,
     caption: "Sunset hits different when you're alone 🌅✨",
-    video: "./reels/reel1.mp4.mp4",
+    video: "./reel1.mp4.mp4",
     userProfile: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e",
     shareCount: 210,
     isFollowed: false
@@ -18,7 +18,7 @@ var reels = [
     isLiked: true,
     commentCount: 890,
     caption: "He just learned a new trick 🐶💛",
-    video: "./reels/reels3.mp4",
+    video: "./reels3.mp4",
     userProfile: "https://images.unsplash.com/photo-1507149833265-60c372daea22",
     shareCount: 520,
     isFollowed: false
@@ -30,7 +30,7 @@ var reels = [
     isLiked: false,
     commentCount: 210,
     caption: "Phone photography >>> 📸🔥",
-    video: "./reels/reels4.mp4",
+    video: "./reels4.mp4",
     userProfile: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde",
     shareCount: 180,
     isFollowed: true
@@ -42,7 +42,7 @@ var reels = [
     isLiked: true,
     commentCount: 432,
     caption: "POV: Late night walks in the city 🌃",
-    video: "./reels/reels6.mp4",
+    video: "./reels6.mp4",
     userProfile: "https://images.unsplash.com/photo-1544005313-94ddf0286df2",
     shareCount: 300,
     isFollowed: true
@@ -54,7 +54,7 @@ var reels = [
     isLiked: false,
     commentCount: 540,
     caption: "This dessert was a masterpiece 😍🍰",
-    video: "./reels/reels5.mp4",
+    video: "./reels5.mp4",
     userProfile: "https://images.unsplash.com/photo-1544723795-3fb6469f5b39",
     shareCount: 410,
     isFollowed: false
@@ -66,7 +66,7 @@ var reels = [
     isLiked: false,
     commentCount: 320,
     caption: "New PR unlocked 🏋️🔥",
-    video: "./reels/reels7.mp4",
+    video: "./reels7.mp4",
     userProfile: "https://images.unsplash.com/photo-1527980965255-d3b416303d12",
     shareCount: 205,
     isFollowed: false
@@ -78,7 +78,7 @@ var reels = [
     isLiked: true,
     commentCount: 620,
     caption: "Room makeover in 5 seconds 🎀✨",
-    video: "./reels/reels9.mp4",
+    video: "./reels9.mp4",
     userProfile: "https://images.unsplash.com/photo-1517841905240-472988babdf9",
     shareCount: 510,
     isFollowed: true
@@ -90,7 +90,7 @@ var reels = [
     isLiked: true,
     commentCount: 1020,
     caption: "Almost fell off the cliff 😭 but worth the shot!",
-    video: "./reels/reels6.mp4",
+    video: "./reels6.mp4",
     userProfile: "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7",
     shareCount: 790,
     isFollowed: false
@@ -102,7 +102,7 @@ var reels = [
     isLiked: false,
     commentCount: 460,
     caption: "Trying a new choreography 💃🔥",
-    video: "./reels/reel1.mp4.mp4",
+    video: "./reel1.mp4.mp4",
     userProfile: "https://images.unsplash.com/photo-1534528741775-53994a69daeb",
     shareCount: 340,
     isFollowed: true
@@ -114,7 +114,7 @@ var reels = [
     isLiked: false,
     commentCount: 150,
     caption: "One JavaScript trick you must know 💻✨",
-    video: "./reels/reels3.mp4",
+    video: "./reels3.mp4",
     userProfile: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d",
     shareCount: 90,
     isFollowed: true
@@ -200,4 +200,5 @@ if(dets.target.className == 'muted'){
   addData()
 }
   
+
 })
